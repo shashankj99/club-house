@@ -1,0 +1,32 @@
+[
+  {
+    "id": "joining",
+    "title": "Joining the club",
+    "answer": "Any student can join. Come to a meeting and ask the organizer to add you to the member list. Beginners are welcome."
+  },
+  {
+    "id": "meeting-times",
+    "title": "Meeting times",
+    "answer": "We meet on Fridays from 4 to 5 p.m. in the campus computer lab."
+  },
+  {
+    "id": "equipment",
+    "title": "Equipment and laptops",
+    "answer": "You can use a computer in the lab. Bring your own laptop if you prefer."
+  },
+  {
+    "id": "membership-fees",
+    "title": "Membership fees",
+    "answer": "Membership is free. There is no fee to join or attend regular meetings."
+  },
+  {
+    "id": "missed-meetings",
+    "title": "Missed meetings",
+    "answer": "Check the club chat for meeting notes and exercises. You can catch up before the next session."
+  },
+  {
+    "id": "contact",
+    "title": "Contacting the club",
+    "answer": "Email the club organizer at coding-club@example.org with questions about the club."
+  }
+]

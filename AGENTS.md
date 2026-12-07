@@ -8,3 +8,5 @@ Build a beginner-friendly Python CLI for the five-day Coding Club FAQ Assistant 
 - [Workshop proposal](docs/Introduction%20to%20Generative%20AI%20Workshop%20Proposal.pdf) is the source for workshop requirements.
 
 Keep answers grounded in the FAQ, show the retrieved source labels, and use `The FAQ does not say.` when the passages cannot answer the question. Run both Hugging Face models locally through Ollama with zero API spend. Build and verify the same CLI on Windows, Linux, and macOS.
+
+Implement only what the current workshop exercise needs. Before finishing a Python change, verify zero strict diagnostics with `pyright --project .` or the Pylance Problems panel using the repository's `pyrightconfig.json`.
