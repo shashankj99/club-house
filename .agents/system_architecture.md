@@ -35,6 +35,7 @@ Manage Ollama outside the CLI using the platform instructions. The application u
 | --- | --- |
 | `python ask.py --check` | Report OS, CPU architecture, Python, and SQLite versions. Validate the FAQ and Chroma using a temporary store, releasing Chroma resources before cleanup. Verify local model tags, embed a sample text, and run a short chat request. Report the stage that fails. |
 | `python ask.py --list` | Print FAQ titles without model calls. |
+| `python ask.py --compare [QUESTION]` | Embed the question and two sample passages, then print them in descending cosine similarity. Defaults to the Day 2 membership-fees question. |
 | `python ask.py --index` | Build or reuse the index for the current FAQ and embedding configuration. |
 | `python ask.py --search` | Prompt for a question and print the retrieved passages and source labels without generation. |
 | `python ask.py` | Prompt for one question, retrieve evidence, generate the answer, print it with the retrieved labels, then exit. |
